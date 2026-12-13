@@ -118,10 +118,12 @@ Each file in [`samples/`](samples) is copied from the real project, with a short
 
 ## Status
 
-In a pilot at a driving school · on Google Play
+In a pilot at a driving school
 
 ## My role
 
 I designed and built the whole system on my own: requirements with the school, data model, permission model, offline sync protocol, Cloud Functions, security rules, the Flutter app, tests, and deployment.
 
-**Reem Mansour**, Full-Stack Software Engineer · reem.mns.ba@gmail.com
+**Reem Mansour**, Full-Stack Software Engineer
+
+[rovira.dev](https://rovira.dev) · [GitHub](https://github.com/engreemmnsba) · [LinkedIn](https://www.linkedin.com/in/reem-mansour-a76938247) · reem.mns.ba@gmail.com
