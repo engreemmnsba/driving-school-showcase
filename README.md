@@ -1,6 +1,18 @@
 # Driving School Management System
 
+![Driving school app cover](docs/cover.jpg)
+
 **One place for a driving school's students, lessons, exams and money, where every student can see what they paid, what they still owe, and when their test is.**
+
+Built for a real driving school in Gaza · [Google Play](https://play.google.com/store/apps/details?id=dev.rovira.taqaddum) · Flutter · Firebase · Cloud Functions (TypeScript)
+
+<p align="center">
+  <img src="docs/screens/student-account.jpg" width="240" alt="Student account: lessons, balance and statement">
+  &nbsp;
+  <img src="docs/screens/payment-receipt.jpg" width="240" alt="Payment receipt sent to the student on WhatsApp">
+  &nbsp;
+  <img src="docs/screens/reports.jpg" width="240" alt="Monthly reports: income, expenses, debts and results">
+</p>
 
 > العربية: [README.ar.md](README.ar.md)
 
