@@ -1,6 +1,18 @@
 # نظام إدارة مدرسة تعليم قيادة
 
+![غلاف تطبيق مدرسة القيادة](docs/cover.jpg)
+
 **مكان واحد لطلاب مدرسة القيادة ودروسها واختباراتها وأموالها، ويعرف فيه كل طالب ما دفعه وما بقي عليه وموعد اختباره.**
+
+مبني لمدرسة قيادة حقيقية في غزة · [Google Play](https://play.google.com/store/apps/details?id=dev.rovira.taqaddum) · Flutter · Firebase · Cloud Functions (TypeScript)
+
+<p align="center">
+  <img src="docs/screens/student-account.jpg" width="240" alt="حساب الطالب: الدروس والرصيد وكشف الحساب">
+  &nbsp;
+  <img src="docs/screens/payment-receipt.jpg" width="240" alt="وصل الدفعة يُرسل للطالب على واتساب">
+  &nbsp;
+  <img src="docs/screens/reports.jpg" width="240" alt="التقارير الشهرية: الإيرادات والمصاريف والديون والنتائج">
+</p>
 
 > English: [README.md](README.md)
 
