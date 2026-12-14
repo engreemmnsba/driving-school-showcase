@@ -123,10 +123,12 @@ flowchart LR
 
 ## الحالة
 
-قيد التجربة في مدرسة تعليم قيادة · منشور على Google Play
+قيد التجربة في مدرسة تعليم قيادة
 
 ## دوري
 
 صمّمت النظام وبنيته كاملًا وحدي: المتطلبات مع المدرسة، ونموذج البيانات، ونموذج الصلاحيات، وبروتوكول المزامنة بدون إنترنت، والدوال السحابية، وقواعد الأمان، وتطبيق Flutter، والاختبارات، والنشر.
 
-**ريم منصور**، مهندسة برمجيات Full-Stack · reem.mns.ba@gmail.com
+**ريم منصور**، مهندسة برمجيات Full-Stack
+
+[rovira.dev](https://rovira.dev) · [GitHub](https://github.com/engreemmnsba) · [LinkedIn](https://www.linkedin.com/in/reem-mansour-a76938247) · reem.mns.ba@gmail.com
